@@ -1,0 +1,142 @@
+{
+  "entity_type": "section",
+  "external_id": "section_ab18b286-ff33-4072-992d-f3727c6809ff:ab18b286-ff33-4072-992d-f3727c6809ff",
+  "template_name": "your_bills_section_horizontal",
+  "template_properties": {
+    "body": {
+      "auto_scroll_enabled": true,
+      "badge": {
+        "cta": {
+          "type": "deeplink"
+        },
+        "icon": "https://assets.dreamplug.in/octapaul/heartbeat/de0d37b0a85811edb942dd1d2dcae4c2.png"
+      },
+      "bills_count": "9",
+      "cards_animation_config": {
+        "count": 10,
+        "delay": 3,
+        "duration": "0.7"
+      },
+      "orientation": "vertical",
+      "template_type": "your_bills_section_horizontal",
+      "title": "UPCOMING BILLS"
+    },
+    "child_list": [
+      {
+        "entity_type": "card",
+        "external_id": "card_1839f4a6-0e4c-4dc3-9fcf-f85234cba40a:ed426f09-1f2b-4ddd-988e-233787accce4",
+        "template_name": "your_bills_card_vertical",
+        "template_properties": {
+          "background": {
+            "color": {
+              "colors": [
+                "#FFFFFF"
+              ],
+              "direction": " TopLeft_BottomRight"
+            }
+          },
+          "body": {
+            "cashback_text": "GET 1% BACK AS GOLD UPTO ₹200",
+            "expiring_text": "₹%s expiring soon",
+            "footer_text": "OVERDUE",
+            "logo": {
+              "bg_color": "#ffffff",
+              "shape": "rectangle",
+              "url": "https://dg1qgqhnfu4m2.cloudfront.net/heartbeat/53ce56e0a12b11ec9ffdcf8085fda1bd.png"
+            },
+            "payment_amount": "₹2,15,705",
+            "payment_tag": "OUTSTANDING",
+            "sub_title": "XXXX XXXX 1236",
+            "template_type": "your_bills_card_vertical",
+            "title": "SBI"
+          },
+          "ctas": {
+            "primary": {
+              "background_color": "#ffffff",
+              "title": "Pay ₹2.15L",
+              "type": "deeplink"
+            }
+          }
+        }
+      },
+      {
+        "entity_type": "card",
+        "external_id": "card_1839f4a6-0e4c-4dc3-9fcf-f85234cba40a:56b9c321-f63e-4450-8cd0-e74dbe8276e1",
+        "template_name": "your_bills_card_vertical",
+        "template_properties": {
+          "background": {
+            "color": {
+              "colors": [
+                "#FFFFFF"
+              ],
+              "direction": " TopLeft_BottomRight"
+            }
+          },
+          "body": {
+            "flipper_config": {
+              "final_stage": {
+                "text": "OVERDUE"
+              },
+              "flip_count": 1,
+              "flip_delay": 2000,
+              "items": [
+                {
+                  "text": "Get 5% off on UPI payments"
+                },
+                {
+                  "text": "OVERDUE"
+                }
+              ]
+            },
+            "logo": {
+              "bg_color": "#ffffff",
+              "shape": "rectangle",
+              "url": "https://dg1qgqhnfu4m2.cloudfront.net/heartbeat/53ce56e0a12b11ec9ffdcf8085fda1bd.png"
+            },
+            "payment_amount": "₹2,15,705",
+            "payment_tag": "OUTSTANDING",
+            "sub_title": "XXXX XXXX 1111",
+            "template_type": "your_bills_card_vertical",
+            "title": "SBI"
+          },
+          "ctas": {
+            "primary": {
+              "background_color": "#ffffff",
+              "title": "Pay ₹2.15L",
+              "type": "deeplink"
+            }
+          }
+        }
+      },
+      {
+        "entity_type": "card",
+        "external_id": "card_1839f4a6-0e4c-4dc3-9fcf-f85234cba40a:6e3eaefa-619c-4a11-9293-1a1a0f704fbf",
+        "template_name": "your_bills_card_vertical",
+        "template_properties": {
+          "background": {
+            "color": {
+              "colors": [
+                "#FFFFFF"
+              ],
+              "direction": " TopLeft_BottomRight"
+            }
+          },
+          "body": {
+            "flipper_config": {
+              "final_stage": {
+                "text": "OVERDUE"
+              },
+              "flip_count": 1,
+              "flip_delay": 2000,
+              "items": [
+                {
+                  "text": "Get 5% off on UPI payments"
+                },
+                {
+                  "text": "OVERDUE"
+                }
+              ]
+            },
+            "logo": {
+              "bg_color": "#ffffff",
+              "shape": "rectangle",
